@@ -1,0 +1,9 @@
+{
+    "editor.fontSize": 20,
+    "editor.formatOnSave": true,
+    "workbench.colorTheme": "Default Dark Modern",
+    "window.autoDetectColorScheme": false,
+    "workbench.preferredHighContrastLightColorTheme": "Default Dark Modern",
+    "workbench.preferredLightColorTheme": "Default Dark Modern",
+    "workbench.preferredDarkColorTheme": "GitHub Dark"
+}
